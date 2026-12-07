@@ -66,6 +66,11 @@ dev = [
     "numpy~=2.4.6"  # for scipy, newer versions dropped Python 3.11
 ]
 
+[tool.uv]
+# Applies only to our own environment (dev, CI), not to the published package: asyncua 2.2.0 annotates
+# NodeId and StatusCode so that basedpyright sees them as `type` (FreeOpcUa/opcua-asyncio#2141).
+constraint-dependencies = ["asyncua<2.2"]
+
 [tool.setuptools]
 include-package-data = true
 
