@@ -1,0 +1,19 @@
+.gitattributes
+  s_fef79205026aae::t_bb26f4a29aaeee 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9df8aeede622bed69d8c0db6d3cd53072d88ddef",
+  "prompts": {},
+  "sessions": {
+    "s_fef79205026aae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "218442e0-55d5-4906-9f2e-75a47e66bdf4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Carsten Harms <Carsten.Harms@dfki.de>"
+    }
+  }
+}
