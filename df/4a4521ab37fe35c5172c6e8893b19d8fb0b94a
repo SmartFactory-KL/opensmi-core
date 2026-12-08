@@ -1,0 +1,19 @@
+.github/workflows/checks.yml
+  s_fef79205026aae::t_5d82e646d5511c 75-78,91-94,96,105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "df4a4521ab37fe35c5172c6e8893b19d8fb0b94a",
+  "prompts": {},
+  "sessions": {
+    "s_fef79205026aae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "218442e0-55d5-4906-9f2e-75a47e66bdf4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Carsten Harms <Carsten.Harms@dfki.de>"
+    }
+  }
+}
