@@ -49,6 +49,23 @@ OpenSMI began as a closed-source project at [SmartFactory-KL](https://smartfacto
 factory since 2020. Its OPC UA information model has been refined across many iterations of research and
 demonstrator use. The framework was open-sourced in 2026 following substantial refactoring and cleanup.
 
+## Development
+
+```shell
+uv sync --group dev --all-extras
+uvx pre-commit install   # once per clone: installs the pre-commit and commit-msg hooks
+uv run pytest -n auto
+```
+
+The hooks check every commit:
+
+- whitespace, line endings (LF), YAML, TOML, the GitHub workflows, merge conflict markers and large files
+- ruff format and basedpyright, as in CI
+- REUSE: every new file needs an SPDX header, or an entry in [REUSE.toml](REUSE.toml) if it is carried unchanged
+- gitleaks: no secrets in the commit
+- the commit message follows [Conventional Commits](https://www.conventionalcommits.org/), with the types `build`,
+  `chore`, `ci`, `docs`, `feat`, `fix`, `perf`, `refactor`, `revert`, `style` and `test`
+
 ## License
 
 The repository follows the [REUSE](https://reuse.software/) specification: every file states its copyright and

@@ -1,0 +1,59 @@
+# SPDX-FileCopyrightText: 2026 OpenSMI Contributors
+# SPDX-License-Identifier: CC0-1.0
+
+# Set up once per clone: `uvx pre-commit install` (installs the pre-commit and commit-msg hooks).
+default_install_hook_types: [ pre-commit, commit-msg ]
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+        args: [ --markdown-linebreak-ext=md ]
+        exclude: &verbatim ^(src/opensmi/core/nodesets/.*\.xml|LICENSES/.*)$  # carried as upstream wrote them
+      - id: end-of-file-fixer
+        exclude: *verbatim
+      - id: mixed-line-ending
+        args: [ --fix=lf ]
+        exclude: *verbatim
+      - id: check-yaml
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: check-added-large-files
+
+  - repo: https://github.com/python-jsonschema/check-jsonschema
+    rev: 0.40.0
+    hooks:
+      - id: check-github-workflows
+
+  - repo: https://github.com/fsfe/reuse-tool
+    rev: v6.2.0
+    hooks:
+      - id: reuse-lint-file
+        additional_dependencies: [ charset-normalizer ]  # reuse needs it on Windows
+
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+
+  - repo: https://github.com/compilerla/conventional-pre-commit
+    rev: v4.5.0
+    hooks:
+      - id: conventional-pre-commit
+        stages: [ commit-msg ]
+
+  # ruff and basedpyright from the project's own environment, so they are the versions CI uses
+  - repo: local
+    hooks:
+      - id: ruff-format
+        name: ruff format
+        entry: uv run ruff format
+        language: system
+        types: [ python ]
+      - id: basedpyright
+        name: basedpyright
+        entry: uv run basedpyright
+        language: system
+        types: [ python ]
+        pass_filenames: false  # check the whole project, like CI
