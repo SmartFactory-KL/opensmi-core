@@ -1,0 +1,30 @@
+# SPDX-FileCopyrightText: 2026 OpenSMI Contributors
+#
+# SPDX-License-Identifier: CC0-1.0
+
+version = 1
+
+# Nodesets carried as they are: their bytes are not ours to change, so they get no SPDX header. Each annotation
+# restates what the files or their owner say.
+
+# OPC Foundation companion specifications. Their header states the "OPC Foundation MIT License 1.00", which is not on
+# the SPDX license list; its text is in LICENSES/LicenseRef-OPCF-MIT-1.00.txt.
+[[annotations]]
+path = [
+    "src/opensmi/core/nodesets/Opc.Ua.Di.NodeSet2.xml",
+    "src/opensmi/core/nodesets/Opc.Ua.Machinery.NodeSet2.xml",
+    "src/opensmi/core/nodesets/Opc.Ua.RSL.NodeSet2.xml",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2005-2022 The OPC Foundation, Inc."
+SPDX-License-Identifier = "LicenseRef-OPCF-MIT-1.00"
+
+# SmartFactory nodesets: released by their owner under MIT.
+[[annotations]]
+path = [
+    "src/opensmi/core/nodesets/Opc.Ua.SmartFactory.MachineSet.NodeSet2.xml",
+    "src/opensmi/core/nodesets/Opc.Ua.SmartFactory.SkillSet.NodeSet2.xml",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Technologie-Initiative SmartFactory KL e.V."
+SPDX-License-Identifier = "MIT"

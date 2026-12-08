@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 OpenSMI Contributors
+# SPDX-License-Identifier: MIT
+
 [build-system]
 requires = ["setuptools>=80", "setuptools-scm[simple]>=9.2"]
 build-backend = "setuptools.build_meta"
@@ -11,8 +14,8 @@ authors = [
     { name = "Carsten Harms", email = "Carsten.Harms@dfki.de" },
     { name = "Simon Jungbluth", email = "Simon.Jungbluth@smartfactory.de" },
 ]
-license = "MIT"
-license-files = ["LICENSES/MIT.txt"]
+license = "MIT AND LicenseRef-OPCF-MIT-1.00" # the OPC Foundation nodesets, see REUSE.toml
+license-files = ["LICENSES/MIT.txt", "LICENSES/LicenseRef-OPCF-MIT-1.00.txt"]
 
 # see https://pypi.org/classifiers/
 classifiers = [

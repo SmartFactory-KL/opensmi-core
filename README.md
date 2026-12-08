@@ -1,3 +1,8 @@
+<!--
+SPDX-FileCopyrightText: 2026 OpenSMI Contributors
+SPDX-License-Identifier: MIT
+-->
+
 ![OpenSMI Logo](https://smartfactory.de/wp-content/uploads/2026/09/Logo_OpenSMI.png)
 
 [![Docs](https://img.shields.io/badge/docs-online-blue)](https://smartfactory-kl.github.io/opensmi-core/)
@@ -46,4 +51,12 @@ demonstrator use. The framework was open-sourced in 2026 following substantial r
 
 ## License
 
-[MIT License](LICENSE)
+The repository follows the [REUSE](https://reuse.software/) specification: every file states its copyright and
+license, in its header or, for files carried unchanged, in [REUSE.toml](REUSE.toml).
+
+| What | License | Copyright |
+|---|---|---|
+| The library and its tools | [MIT](LICENSES/MIT.txt) | OpenSMI Contributors |
+| OPC Foundation nodesets: DI, Machinery, RSL (`src/opensmi/core/nodesets/Opc.Ua.{Di,Machinery,RSL}.NodeSet2.xml`) | [OPC Foundation MIT License 1.00](LICENSES/LicenseRef-OPCF-MIT-1.00.txt) | The OPC Foundation, Inc. |
+| SmartFactory nodesets: MachineSet, SkillSet (`src/opensmi/core/nodesets/Opc.Ua.SmartFactory.*.NodeSet2.xml`) | [MIT](LICENSES/MIT.txt) | Technologie-Initiative SmartFactory KL e.V. |
+| Configuration files, e.g. `.gitignore` and the GitHub workflows | [CC0 1.0](LICENSES/CC0-1.0.txt) | OpenSMI Contributors |

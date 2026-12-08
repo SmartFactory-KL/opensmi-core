@@ -1,3 +1,8 @@
+<!--
+SPDX-FileCopyrightText: 2026 OpenSMI Contributors
+SPDX-License-Identifier: MIT
+-->
+
 # Deviations from the upstream nodesets
 
 Changes in our copies of the NodeSet2 XML files that are not yet in an upstream release. Each one is agreed with the
