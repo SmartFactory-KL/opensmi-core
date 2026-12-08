@@ -16,6 +16,7 @@ jobs:
   lint:
     name: Ruff and basedpyright
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - uses: actions/checkout@v4
@@ -40,6 +41,7 @@ jobs:
   generated:
     name: Generated nodeset modules are up to date
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - uses: actions/checkout@v4
@@ -66,8 +68,24 @@ jobs:
             exit 1
           fi
 
+  docs:
+    name: API docs build (no publishing)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+
+      - name: pydoctor
+        run: uvx pydoctor   # only checks that the docs build; api-docs.yml publishes them, from main only
+
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
