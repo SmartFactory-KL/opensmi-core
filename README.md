@@ -20,15 +20,15 @@ Core functionality for other OpenSMI packages such as:
 ## Features
 
 - (Nested) Configuration parsing into dataclasses from TOML files (See [config.py](src/opensmi/core/config.py))
-- Lifecycle management via mixin and `@lifecycle` decorators, allowing explicit ordering 
+- Lifecycle management via mixin and `@lifecycle` decorators, allowing explicit ordering
   (See [lifecycle_mixin.py](src/opensmi/core/lifecycle_mixin.py))
 - Simple callbacks via `Signal` (similar to [aiosignal](https://pypi.org/project/aiosignal/), but without freezing)
   (See [signal.py](src/opensmi/core/signal.py))
-- [asyncua](https://pypi.org/project/asyncua/) (OPC UA) helpers 
+- [asyncua](https://pypi.org/project/asyncua/) (OPC UA) helpers
   - Node helper functions (See [ua_node_util.py](src/opensmi/core/ua_node_util.py))
   - SubscriptionManager (See [subscription_manager.py](src/opensmi/core/subscription_manager.py))
 - Enums for OpenSMI machine, component and skill states
-- All [UN/CEFACT-Rec20](https://unece.org/trade/documents/2021/06/uncefact-rec20-0) units as a type-checkable enum. 
+- All [UN/CEFACT-Rec20](https://unece.org/trade/documents/2021/06/uncefact-rec20-0) units as a type-checkable enum.
   (See [unit_all.py](src/opensmi/core/unit_all.py))
 - [Structured Logging](https://pypi.org/project/structlog/) configuration (See [logging.py](src/opensmi/core/logging.py))
 

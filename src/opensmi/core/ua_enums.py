@@ -34,7 +34,7 @@ class SkillState(Enum):
     SUSPENDED = (14, "Suspended")
     """State indicating that the skill is suspended."""
     COMPLETED = (15, "Completed")
-    """State indicating that the skill is completed. 
+    """State indicating that the skill is completed.
     Only used for finite skills, because continuous skills do not complete."""
 
     STARTING = (16, "Starting")
@@ -71,7 +71,7 @@ class MachineryItemState(LocalizedTextEnum):
     OUT_OF_SERVICE = "OutOfService"
     """The machine is not functional and does not perform any activity (e.g., error, blocked)"""
     NOT_EXECUTING = "NotExecuting"
-    """The machine is available & functional and does not perform any activity. 
+    """The machine is available & functional and does not perform any activity.
     It waits for an action from outside to start or restart an activity."""
     EXECUTING = "Executing"
     """The machine is available & functional and is actively performing an activity (pursues a purpose)."""
